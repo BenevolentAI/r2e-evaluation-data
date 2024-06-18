@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/751468139.svg)](https://zenodo.org/doi/10.5281/zenodo.12088286)
 # Retrieve to Explain (R2E) Evaluation Data
 
 This repository contains the three performance evaluation datasets associated with our paper: [*Retrieve to Explain: Evidence-driven Predictions with Language Models*](https://arxiv.org/abs/2402.04068).
